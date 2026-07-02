@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Primeiro CRUD</title>
+    <!-- Aqui conectamos o arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Cadastro de Usuários</h2>
+        
+        <!-- Formulário para Criar e Atualizar (Create / Update) -->
+        <form id="formulario">
+            <input type="text" id="nome" placeholder="Digite o nome" required>
+            <input type="email" id="email" placeholder="Digite o e-mail" required>
+            <button type="submit">Salvar</button>
+        </form>
+
+        <!-- Tabela para Ler os dados (Read) -->
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>E-mail</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody id="tabela-corpo">
+                <!-- Os dados inseridos pelo JavaScript aparecerão aqui -->
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Aqui conectamos o arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
